@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="个人网站 - 展示作品、技能与联系方式" />
+    <title>我的个人网站</title>
+    <!-- 引入字体：中文衬线 + 西文无衬线 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Noto+Serif+SC:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- 顶部导航 -->
+    <header class="site-header" id="top">
+      <nav class="nav container" aria-label="主导航">
+        <a class="logo" href="#top">Portfolio</a>
+        <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#about">关于</a></li>
+          <li><a href="#skills">技能</a></li>
+          <li><a href="#projects">项目</a></li>
+          <li><a href="#contact">联系</a></li>
+        </ul>
+        <button class="theme-toggle" aria-label="切换主题" title="切换明暗主题">
+          <span class="theme-icon theme-icon--light">☀</span>
+          <span class="theme-icon theme-icon--dark">☾</span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- 首屏 Hero -->
+      <section class="hero section" id="hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <p class="hero-greeting">你好，我是</p>
+          <h1 class="hero-name">你的名字</h1>
+          <p class="hero-title">全栈开发者 · 创意构建者</p>
+          <p class="hero-desc">
+            专注于构建优雅、高效的 Web 应用。热爱代码，也热爱把想法变成现实。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">查看项目</a>
+            <a class="btn btn-outline" href="#contact">联系我</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">年经验</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">10+</span>
+              <span class="stat-label">完成项目</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">∞</span>
+              <span class="stat-label">学习热情</span>
+            </div>
+          </div>
+        </div>
+        <a class="scroll-hint" href="#about" aria-label="向下滚动">
+          <span></span>
+        </a>
+      </section>
+
+      <!-- 关于我 -->
+      <section class="section" id="about">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-tag">About</span>
+            <h2>关于我</h2>
+          </header>
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                我是一名充满热情的开发者，擅长前端与后端开发。从用户界面到服务端架构，
+                我享受将复杂问题拆解并优雅解决的过程。
+              </p>
+              <p>
+                工作之余，我喜欢阅读技术博客、参与开源项目，以及探索新的工具与框架。
+                我相信持续学习是程序员最重要的品质之一。
+              </p>
+              <ul class="about-highlights">
+                <li>📍 中国</li>
+                <li>🎓 计算机相关专业</li>
+                <li>💼 开放远程 / 兼职机会</li>
+              </ul>
+            </div>
+            <div class="about-card">
+              <div class="avatar" aria-hidden="true">
+                <span>你</span>
+              </div>
+              <h3>你的名字</h3>
+              <p>Web Developer</p>
+              <div class="social-links">
+                <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+                <a href="mailto:your@email.com" aria-label="邮箱">Email</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 技能 -->
+      <section class="section section-alt" id="skills">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-tag">Skills</span>
+            <h2>技能栈</h2>
+          </header>
+          <div class="skills-grid" id="skills-grid">
+            <!-- 由 JS 动态渲染技能卡片 -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 项目 -->
+      <section class="section" id="projects">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-tag">Projects</span>
+            <h2>精选项目</h2>
+          </header>
+          <div class="projects-grid" id="projects-grid">
+            <!-- 由 JS 动态渲染项目卡片 -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 联系 -->
+      <section class="section section-alt" id="contact">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-tag">Contact</span>
+            <h2>联系我</h2>
+          </header>
+          <div class="contact-wrapper">
+            <div class="contact-info">
+              <p>有合作意向或想聊聊技术？欢迎随时联系。</p>
+              <ul>
+                <li>
+                  <strong>邮箱</strong>
+                  <a href="mailto:your@email.com">your@email.com</a>
+                </li>
+                <li>
+                  <strong>GitHub</strong>
+                  <a href="https://github.com" target="_blank" rel="noopener">github.com/yourname</a>
+                </li>
+              </ul>
+            </div>
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="name">姓名</label>
+                <input type="text" id="name" name="name" required placeholder="怎么称呼你" />
+                <span class="form-error" data-for="name"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">邮箱</label>
+                <input type="email" id="email" name="email" required placeholder="your@email.com" />
+                <span class="form-error" data-for="email"></span>
+              </div>
+              <div class="form-group">
+                <label for="message">留言</label>
+                <textarea id="message" name="message" rows="4" required placeholder="想说点什么..."></textarea>
+                <span class="form-error" data-for="message"></span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">发送消息</button>
+              <p class="form-success" id="form-success" hidden>感谢留言！我会尽快回复你。</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="year"></span> 你的名字. 保留所有权利.</p>
+        <a href="#top" class="back-to-top">回到顶部 ↑</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
